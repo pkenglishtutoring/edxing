@@ -1,0 +1,1060 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adjectives: -ed vs -ing | ESL Practice</title>
+    <style>
+        :root {
+            --bg: #f0f4f8;
+            --card-bg: #ffffff;
+            --text: #2d3748;
+            --text-light: #4a5568;
+            --ed-color: #3b82f6;
+            --ed-bg: #eff6ff;
+            --ed-border: #93c5fd;
+            --ing-color: #f59e0b;
+            --ing-bg: #fffbeb;
+            --ing-border: #fcd34d;
+            --correct: #10b981;
+            --correct-bg: #ecfdf5;
+            --incorrect: #ef4444;
+            --incorrect-bg: #fef2f2;
+            --primary: #6366f1;
+            --primary-hover: #4f46e5;
+            --shadow: 0 1px 3px rgba(0, 0, 0, 0.08), 0 1px 2px rgba(0, 0, 0, 0.06);
+            --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.07), 0 2px 4px rgba(0, 0, 0, 0.06);
+            --shadow-lg: 0 10px 25px rgba(0, 0, 0, 0.1), 0 4px 10px rgba(0, 0, 0, 0.06);
+            --radius: 12px;
+            --radius-sm: 8px;
+            --transition: 0.2s ease;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', 'Inter', system-ui, -apple-system, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+        }
+
+        /* Header */
+        .header {
+            text-align: center;
+            padding: 32px 24px 20px;
+            background: var(--card-bg);
+            border-radius: var(--radius);
+            box-shadow: var(--shadow-md);
+            position: relative;
+            overflow: hidden;
+        }
+        .header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 5px;
+            background: linear-gradient(90deg, var(--ed-color), var(--ing-color));
+        }
+        .header h1 {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #1a202c;
+            margin-bottom: 6px;
+            letter-spacing: -0.02em;
+        }
+        .header .subtitle {
+            font-size: 1.05rem;
+            color: var(--text-light);
+            font-weight: 400;
+        }
+        .header .icon-row {
+            font-size: 2.5rem;
+            margin-bottom: 8px;
+        }
+
+        /* Explanation Section */
+        .explanation-section {
+            background: var(--card-bg);
+            border-radius: var(--radius);
+            box-shadow: var(--shadow-md);
+            padding: 28px 28px 20px;
+        }
+        .explanation-section h2 {
+            font-size: 1.35rem;
+            font-weight: 700;
+            margin-bottom: 18px;
+            color: #1a202c;
+            text-align: center;
+        }
+        .explanation-cards {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-bottom: 18px;
+        }
+        @media (max-width: 600px) {
+            .explanation-cards {
+                grid-template-columns: 1fr;
+            }
+        }
+        .exp-card {
+            border-radius: var(--radius-sm);
+            padding: 20px 18px;
+            border: 2px solid transparent;
+            transition: var(--transition);
+        }
+        .exp-card.ed-card {
+            background: var(--ed-bg);
+            border-color: var(--ed-border);
+        }
+        .exp-card.ing-card {
+            background: var(--ing-bg);
+            border-color: var(--ing-border);
+        }
+        .exp-card h3 {
+            font-size: 1.2rem;
+            font-weight: 700;
+            margin-bottom: 6px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .exp-card.ed-card h3 {
+            color: #1d4ed8;
+        }
+        .exp-card.ing-card h3 {
+            color: #b45309;
+        }
+        .exp-card .tagline {
+            font-weight: 600;
+            font-size: 0.9rem;
+            margin-bottom: 10px;
+            color: var(--text-light);
+        }
+        .exp-card ul {
+            list-style: none;
+            padding: 0;
+        }
+        .exp-card ul li {
+            padding: 6px 0;
+            font-size: 0.95rem;
+            border-bottom: 1px dashed rgba(0, 0, 0, 0.08);
+            display: flex;
+            align-items: baseline;
+            gap: 6px;
+        }
+        .exp-card ul li:last-child {
+            border-bottom: none;
+        }
+        .exp-card .highlight {
+            font-weight: 700;
+            padding: 2px 7px;
+            border-radius: 4px;
+            font-size: 0.9rem;
+            white-space: nowrap;
+        }
+        .ed-card .highlight {
+            background: #dbeafe;
+            color: #1d4ed8;
+        }
+        .ing-card .highlight {
+            background: #fef3c7;
+            color: #92400e;
+        }
+        .key-rule {
+            text-align: center;
+            font-weight: 600;
+            font-size: 1rem;
+            color: #374151;
+            background: #f9fafb;
+            padding: 14px 18px;
+            border-radius: var(--radius-sm);
+            border: 1px dashed #d1d5db;
+            line-height: 1.6;
+        }
+        .key-rule strong {
+            color: #1d4ed8;
+        }
+        .key-rule strong.ing-strong {
+            color: #b45309;
+        }
+
+        /* Exercise Section */
+        .exercise-section {
+            background: var(--card-bg);
+            border-radius: var(--radius);
+            box-shadow: var(--shadow-md);
+            padding: 28px;
+        }
+        .exercise-section h2 {
+            font-size: 1.35rem;
+            font-weight: 700;
+            margin-bottom: 6px;
+            color: #1a202c;
+            text-align: center;
+        }
+        .exercise-section .instructions {
+            text-align: center;
+            color: var(--text-light);
+            margin-bottom: 22px;
+            font-size: 0.95rem;
+        }
+        .shuffle-row {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 18px;
+        }
+        .btn-shuffle {
+            background: #fff;
+            color: #4f46e5;
+            border: 2px solid #c7d2fe;
+            font-weight: 600;
+            padding: 10px 22px;
+            font-size: 0.95rem;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all var(--transition);
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-family: inherit;
+            letter-spacing: 0.01em;
+        }
+        .btn-shuffle:hover {
+            background: #eef2ff;
+            border-color: #a5b4fc;
+            transform: translateY(-1px);
+            box-shadow: 0 4px 8px rgba(99, 102, 241, 0.1);
+        }
+        .exercise-list {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+        .exercise-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 12px 16px;
+            background: #fafbfc;
+            border-radius: var(--radius-sm);
+            border: 1px solid #e5e7eb;
+            transition: var(--transition);
+            flex-wrap: wrap;
+        }
+        .exercise-item:hover {
+            border-color: #cbd5e1;
+            box-shadow: var(--shadow);
+        }
+        .exercise-item .item-number {
+            font-weight: 700;
+            color: #9ca3af;
+            min-width: 28px;
+            font-size: 0.9rem;
+            flex-shrink: 0;
+        }
+        .exercise-item .sentence-part {
+            font-size: 1rem;
+            color: var(--text);
+            white-space: nowrap;
+        }
+        .exercise-item .blank-input {
+            width: 130px;
+            padding: 8px 12px;
+            border: 2px solid #d1d5db;
+            border-radius: 6px;
+            font-size: 1rem;
+            font-weight: 600;
+            text-align: center;
+            color: #1a202c;
+            background: #fff;
+            transition: var(--transition);
+            font-family: inherit;
+            letter-spacing: 0.02em;
+        }
+        .exercise-item .blank-input:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.12);
+            background: #fff;
+        }
+        .exercise-item .blank-input::placeholder {
+            color: #cbd5e1;
+            font-weight: 400;
+            font-style: italic;
+            letter-spacing: 0;
+        }
+        .exercise-item .base-word-hint {
+            font-size: 0.85rem;
+            color: #9ca3af;
+            font-style: italic;
+            white-space: nowrap;
+        }
+        @media (max-width: 500px) {
+            .exercise-item {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 6px;
+                padding: 14px;
+            }
+            .exercise-item .sentence-part {
+                white-space: normal;
+            }
+            .exercise-item .blank-input {
+                width: 100%;
+            }
+            .exercise-item .base-word-hint {
+                align-self: flex-end;
+            }
+        }
+
+        /* Buttons */
+        .btn-row {
+            display: flex;
+            gap: 12px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 24px;
+        }
+        .btn {
+            padding: 12px 28px;
+            font-size: 1rem;
+            font-weight: 600;
+            border-radius: 8px;
+            cursor: pointer;
+            border: none;
+            transition: all var(--transition);
+            font-family: inherit;
+            letter-spacing: 0.01em;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .btn-check {
+            background: var(--primary);
+            color: #fff;
+            box-shadow: 0 2px 8px rgba(99, 102, 241, 0.3);
+        }
+        .btn-check:hover {
+            background: var(--primary-hover);
+            box-shadow: 0 4px 14px rgba(99, 102, 241, 0.4);
+            transform: translateY(-1px);
+        }
+        .btn-check:active {
+            transform: translateY(0);
+            box-shadow: 0 1px 4px rgba(99, 102, 241, 0.3);
+        }
+        .btn-reset {
+            background: #fff;
+            color: var(--text);
+            border: 2px solid #d1d5db;
+        }
+        .btn-reset:hover {
+            background: #f9fafb;
+            border-color: #9ca3af;
+        }
+        .btn-try-again {
+            background: #fff;
+            color: var(--primary);
+            border: 2px solid var(--primary);
+            font-weight: 600;
+        }
+        .btn-try-again:hover {
+            background: #eef2ff;
+            border-color: var(--primary-hover);
+            color: var(--primary-hover);
+        }
+
+        /* Results Section */
+        .results-section {
+            background: var(--card-bg);
+            border-radius: var(--radius);
+            box-shadow: var(--shadow-lg);
+            padding: 28px;
+            display: none;
+            animation: fadeSlideIn 0.4s ease;
+        }
+        .results-section.visible {
+            display: block;
+        }
+        @keyframes fadeSlideIn {
+            from {
+                opacity: 0;
+                transform: translateY(16px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        .results-section h2 {
+            font-size: 1.35rem;
+            font-weight: 700;
+            text-align: center;
+            margin-bottom: 8px;
+            color: #1a202c;
+        }
+        .score-display {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .score-circle {
+            display: inline-block;
+            width: 90px;
+            height: 90px;
+            border-radius: 50%;
+            font-weight: 700;
+            font-size: 1.6rem;
+            line-height: 90px;
+            text-align: center;
+            color: #fff;
+            margin-bottom: 4px;
+            box-shadow: var(--shadow-md);
+            transition: background 0.3s ease;
+        }
+        .score-circle.great {
+            background: #10b981;
+        }
+        .score-circle.good {
+            background: #f59e0b;
+        }
+        .score-circle.needs-work {
+            background: #ef4444;
+        }
+        .score-label {
+            font-size: 0.9rem;
+            color: var(--text-light);
+            font-weight: 500;
+        }
+        .result-summary {
+            text-align: center;
+            font-weight: 600;
+            font-size: 1rem;
+            margin-bottom: 20px;
+            padding: 10px 16px;
+            border-radius: var(--radius-sm);
+        }
+        .result-summary.excellent {
+            background: #ecfdf5;
+            color: #065f46;
+        }
+        .result-summary.partial {
+            background: #fffbeb;
+            color: #92400e;
+        }
+        .result-summary.poor {
+            background: #fef2f2;
+            color: #991b1b;
+        }
+        .result-list {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            max-height: 500px;
+            overflow-y: auto;
+            padding-right: 4px;
+        }
+        .result-item {
+            padding: 14px 16px;
+            border-radius: var(--radius-sm);
+            border: 1px solid #e5e7eb;
+            font-size: 0.95rem;
+            line-height: 1.5;
+            transition: var(--transition);
+        }
+        .result-item.correct-result {
+            background: var(--correct-bg);
+            border-left: 4px solid var(--correct);
+        }
+        .result-item.incorrect-result {
+            background: var(--incorrect-bg);
+            border-left: 4px solid var(--incorrect);
+        }
+        .result-item .status-icon {
+            font-weight: 700;
+            font-size: 1.1rem;
+            margin-right: 6px;
+        }
+        .result-item.correct-result .status-icon {
+            color: var(--correct);
+        }
+        .result-item.incorrect-result .status-icon {
+            color: var(--incorrect);
+        }
+        .result-item .user-answer {
+            font-weight: 700;
+            padding: 2px 7px;
+            border-radius: 4px;
+        }
+        .result-item.correct-result .user-answer {
+            background: #a7f3d0;
+            color: #065f46;
+        }
+        .result-item.incorrect-result .user-answer {
+            background: #fecaca;
+            color: #991b1b;
+            text-decoration: line-through;
+            text-decoration-thickness: 2px;
+        }
+        .result-item .correction {
+            font-weight: 700;
+            padding: 2px 7px;
+            border-radius: 4px;
+            background: #a7f3d0;
+            color: #065f46;
+            margin-left: 4px;
+        }
+        .result-item .sentence-display {
+            margin-top: 2px;
+        }
+
+        /* Footer */
+        .footer-note {
+            text-align: center;
+            font-size: 0.85rem;
+            color: #9ca3af;
+            padding: 8px;
+        }
+
+        /* Scrollbar */
+        .result-list::-webkit-scrollbar {
+            width: 6px;
+        }
+        .result-list::-webkit-scrollbar-track {
+            background: #f1f5f9;
+            border-radius: 3px;
+        }
+        .result-list::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 3px;
+        }
+
+        /* Smooth scroll */
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="icon-row">📝✨</div>
+            <h1>-ed vs -ing Adjectives</h1>
+            <p class="subtitle">Master the difference between describing feelings and describing things</p>
+        </header>
+
+        <!-- Explanation Section -->
+        <section class="explanation-section" id="explanation">
+            <h2>📖 Quick Explanation</h2>
+            <div class="explanation-cards">
+                <div class="exp-card ed-card">
+                    <h3>😊 -ed Adjectives</h3>
+                    <p class="tagline">Describe how someone <strong>FEELS</strong></p>
+                    <ul>
+                        <li>I am <span class="highlight">bored</span> → my feeling</li>
+                        <li>She is <span class="highlight">excited</span> → her emotion</li>
+                        <li>He looks <span class="highlight">tired</span> → his state</li>
+                        <li>They felt <span class="highlight">surprised</span> → their reaction</li>
+                    </ul>
+                </div>
+                <div class="exp-card ing-card">
+                    <h3>🎯 -ing Adjectives</h3>
+                    <p class="tagline">Describe the thing that <strong>CAUSES</strong> the feeling</p>
+                    <ul>
+                        <li>The movie is <span class="highlight">boring</span> → it causes boredom</li>
+                        <li>The news is <span class="highlight">exciting</span> → it causes excitement</li>
+                        <li>The work is <span class="highlight">tiring</span> → it causes tiredness</li>
+                        <li>The result was <span class="highlight">surprising</span> → it caused surprise</li>
+                    </ul>
+                </div>
+            </div>
+            <p class="key-rule">
+                💡 <strong>Key Rule:</strong> Use <strong>-ed</strong> for people's feelings &nbsp;|&nbsp;
+                Use <strong class="ing-strong">-ing</strong> for things that cause those feelings
+            </p>
+        </section>
+
+        <!-- Exercise Section -->
+        <section class="exercise-section" id="exercises">
+            <h2>✏️ Practice Exercises</h2>
+            <p class="instructions">Type the complete adjective (base word + <strong>-ed</strong> or <strong>-ing</strong>). <br><em>🔀 Sentences are randomly mixed – look carefully!</em></p>
+            <div class="shuffle-row">
+                <button class="btn-shuffle" id="btnShuffle" title="Mix the sentences again for a new challenge">
+                    🔀 Shuffle Sentences
+                </button>
+            </div>
+            <div class="exercise-list" id="exerciseList">
+                <!-- Generated by JavaScript -->
+            </div>
+            <div class="btn-row">
+                <button class="btn btn-check" id="btnCheck" title="Check your answers">
+                    ✅ Check Answers
+                </button>
+                <button class="btn btn-reset" id="btnReset" title="Clear all answers">
+                    🔄 Reset
+                </button>
+            </div>
+        </section>
+
+        <!-- Results Section -->
+        <section class="results-section" id="resultsSection">
+            <h2>📊 Your Results</h2>
+            <div class="score-display" id="scoreDisplay"></div>
+            <div class="result-summary" id="resultSummary"></div>
+            <div class="result-list" id="resultList"></div>
+            <div class="btn-row" style="margin-top: 20px;">
+                <button class="btn btn-try-again" id="btnTryAgain">
+                    🔄 Try Again
+                </button>
+            </div>
+        </section>
+
+        <p class="footer-note">💡 Tip: If you're talking about a person's feeling → use <strong>-ed</strong>. If you're talking about what causes the feeling → use <strong>-ing</strong>.</p>
+    </div>
+
+    <script>
+        (function() {
+            // ============ ORIGINAL EXERCISE DATA (never modified) ============
+            const originalExercises = [{
+                id: 1,
+                before: 'I was',
+                after: 'at the party.',
+                base: 'bore',
+                correct: 'bored',
+                hint: 'How did I feel?'
+            }, {
+                id: 2,
+                before: 'The party was really',
+                after: '',
+                base: 'bore',
+                correct: 'boring',
+                hint: 'What was the party like?'
+            }, {
+                id: 3,
+                before: 'She felt very',
+                after: 'about her trip to Japan.',
+                base: 'excite',
+                correct: 'excited',
+                hint: 'How did she feel?'
+            }, {
+                id: 4,
+                before: 'The trip to Japan was absolutely',
+                after: '',
+                base: 'excite',
+                correct: 'exciting',
+                hint: 'What was the trip like?'
+            }, {
+                id: 5,
+                before: 'He looked',
+                after: 'after working 12 hours.',
+                base: 'tire',
+                correct: 'tired',
+                hint: 'How did he look/feel?'
+            }, {
+                id: 6,
+                before: 'Working 12 hours is very',
+                after: '',
+                base: 'tire',
+                correct: 'tiring',
+                hint: 'What is the work like?'
+            }, {
+                id: 7,
+                before: 'The children were',
+                after: 'in the science experiment.',
+                base: 'interest',
+                correct: 'interested',
+                hint: 'How did the children feel?'
+            }, {
+                id: 8,
+                before: 'The science experiment was very',
+                after: '',
+                base: 'interest',
+                correct: 'interesting',
+                hint: 'What was the experiment like?'
+            }, {
+                id: 9,
+                before: 'I felt',
+                after: 'with my test results.',
+                base: 'disappoint',
+                correct: 'disappointed',
+                hint: 'How did I feel?'
+            }, {
+                id: 10,
+                before: 'The test results were',
+                after: '',
+                base: 'disappoint',
+                correct: 'disappointing',
+                hint: 'What were the results like?'
+            }, {
+                id: 11,
+                before: 'She was',
+                after: 'by the unexpected gift.',
+                base: 'surprise',
+                correct: 'surprised',
+                hint: 'How did she feel?'
+            }, {
+                id: 12,
+                before: 'The unexpected gift was',
+                after: '',
+                base: 'surprise',
+                correct: 'surprising',
+                hint: 'What was the gift like?'
+            }, {
+                id: 13,
+                before: 'He got',
+                after: 'by the complicated instructions.',
+                base: 'confuse',
+                correct: 'confused',
+                hint: 'How did he feel?'
+            }, {
+                id: 14,
+                before: 'The instructions were really',
+                after: '',
+                base: 'confuse',
+                correct: 'confusing',
+                hint: 'What were the instructions like?'
+            }, {
+                id: 15,
+                before: 'They were',
+                after: 'by the loud thunder.',
+                base: 'frighten',
+                correct: 'frightened',
+                hint: 'How did they feel?'
+            }, {
+                id: 16,
+                before: 'The thunder was',
+                after: '',
+                base: 'frighten',
+                correct: 'frightening',
+                hint: 'What was the thunder like?'
+            }, {
+                id: 17,
+                before: "I'm",
+                after: 'about the final exam.',
+                base: 'worry',
+                correct: 'worried',
+                hint: 'How do I feel?'
+            }, {
+                id: 18,
+                before: 'The final exam is',
+                after: '',
+                base: 'worry',
+                correct: 'worrying',
+                hint: 'What is the exam like?'
+            }, {
+                id: 19,
+                before: 'She felt',
+                after: 'with her completed project.',
+                base: 'satisfy',
+                correct: 'satisfied',
+                hint: 'How did she feel?'
+            }, {
+                id: 20,
+                before: 'Completing the project was very',
+                after: '',
+                base: 'satisfy',
+                correct: 'satisfying',
+                hint: 'What was the experience like?'
+            }];
+
+            // ============ CURRENT EXERCISE ORDER (shuffled) ============
+            let exercises = [...originalExercises];
+
+            // ============ DOM ELEMENTS ============
+            const exerciseList = document.getElementById('exerciseList');
+            const resultsSection = document.getElementById('resultsSection');
+            const resultList = document.getElementById('resultList');
+            const scoreDisplay = document.getElementById('scoreDisplay');
+            const resultSummary = document.getElementById('resultSummary');
+            const btnCheck = document.getElementById('btnCheck');
+            const btnReset = document.getElementById('btnReset');
+            const btnTryAgain = document.getElementById('btnTryAgain');
+            const btnShuffle = document.getElementById('btnShuffle');
+
+            // ============ UTILITY: FISHER-YATES SHUFFLE ============
+            function shuffleArray(arr) {
+                for (let i = arr.length - 1; i > 0; i--) {
+                    const j = Math.floor(Math.random() * (i + 1));
+                    [arr[i], arr[j]] = [arr[j], arr[i]];
+                }
+                return arr;
+            }
+
+            // ============ SHUFFLE & RE-RENDER (clears inputs) ============
+            function shuffleAndRender() {
+                // Create a new shuffled copy from the original data
+                const newExercises = [...originalExercises];
+                shuffleArray(newExercises);
+                exercises = newExercises;
+                // Clear any existing highlights and inputs
+                clearHighlights();
+                hideResults();
+                renderExercises();
+                // Scroll to top of exercise section
+                document.getElementById('exercises').scrollIntoView({ behavior: 'smooth', block: 'start' });
+                // Focus first input
+                const firstInput = document.querySelector('.blank-input');
+                if (firstInput) firstInput.focus();
+            }
+
+            // ============ RENDER EXERCISES ============
+            function renderExercises() {
+                exerciseList.innerHTML = '';
+                exercises.forEach((ex, index) => {
+                    const displayNumber = index + 1; // sequential number based on shuffled order
+                    const item = document.createElement('div');
+                    item.className = 'exercise-item';
+                    item.innerHTML = `
+                        <span class="item-number">${displayNumber}.</span>
+                        <span class="sentence-part">${ex.before}</span>
+                        <input
+                            type="text"
+                            class="blank-input"
+                            data-index="${index}"
+                            placeholder="type adjective..."
+                            autocomplete="off"
+                            spellcheck="false"
+                        >
+                        <span class="sentence-part">${ex.after}</span>
+                        <span class="base-word-hint">(${ex.base})</span>
+                    `;
+                    exerciseList.appendChild(item);
+                });
+            }
+
+            // ============ GET ALL INPUTS ============
+            function getInputs() {
+                return document.querySelectorAll('.blank-input');
+            }
+
+            // ============ CHECK ANSWERS ============
+            function checkAnswers() {
+                const inputs = getInputs();
+                let correctCount = 0;
+                const results = [];
+
+                inputs.forEach((input, index) => {
+                    const studentAnswer = input.value.trim();
+                    const correctAnswer = exercises[index].correct;
+                    const isCorrect = studentAnswer.toLowerCase() === correctAnswer.toLowerCase();
+
+                    if (isCorrect) {
+                        correctCount++;
+                    }
+
+                    results.push({
+                        index: index,
+                        exercise: exercises[index],
+                        studentAnswer: studentAnswer || '(no answer)',
+                        isCorrect: isCorrect,
+                        correctAnswer: correctAnswer,
+                    });
+                });
+
+                return {
+                    results,
+                    correctCount,
+                    total: exercises.length,
+                    percentage: Math.round((correctCount / exercises.length) * 100),
+                };
+            }
+
+            // ============ DISPLAY RESULTS ============
+            function displayResults(data) {
+                const { results, correctCount, total, percentage } = data;
+
+                // Score circle
+                let scoreClass = 'needs-work';
+                let emoji = '😟';
+                if (percentage >= 90) {
+                    scoreClass = 'great';
+                    emoji = '🎉';
+                } else if (percentage >= 60) {
+                    scoreClass = 'good';
+                    emoji = '👍';
+                }
+                scoreDisplay.innerHTML = `
+                    <div class="score-circle ${scoreClass}">${percentage}%</div>
+                    <p class="score-label">${correctCount} / ${total} correct ${emoji}</p>
+                `;
+
+                // Summary
+                let summaryClass = 'poor';
+                let summaryText = '';
+                if (percentage >= 90) {
+                    summaryClass = 'excellent';
+                    summaryText = '🌟 Excellent work! You really understand the difference between -ed and -ing adjectives!';
+                } else if (percentage >= 70) {
+                    summaryClass = 'partial';
+                    summaryText = '👍 Good job! Review the mistakes below to improve further.';
+                } else if (percentage >= 50) {
+                    summaryClass = 'partial';
+                    summaryText = '📖 You\'re getting there! Pay close attention to whether the sentence describes a feeling or a thing.';
+                } else {
+                    summaryClass = 'poor';
+                    summaryText = '📚 Keep practicing! Remember: <strong>-ed</strong> = feelings, <strong>-ing</strong> = things that cause feelings.';
+                }
+                resultSummary.className = 'result-summary ' + summaryClass;
+                resultSummary.innerHTML = summaryText;
+
+                // Result list
+                resultList.innerHTML = '';
+                results.forEach((r) => {
+                    const item = document.createElement('div');
+                    item.className = r.isCorrect ? 'result-item correct-result' : 'result-item incorrect-result';
+                    const statusIcon = r.isCorrect ? '✅' : '❌';
+                    const ex = r.exercise;
+                    const displayNumber = r.index + 1; // matches the shuffled order
+
+                    if (r.isCorrect) {
+                        item.innerHTML = `
+                            <span class="status-icon">${statusIcon}</span>
+                            <strong>#${displayNumber}</strong>
+                            <span class="sentence-display">
+                                ${ex.before} <span class="user-answer">${r.studentAnswer}</span> ${ex.after}
+                                <em style="color:#9ca3af;">(${ex.base})</em>
+                            </span>
+                        `;
+                    } else {
+                        item.innerHTML = `
+                            <span class="status-icon">${statusIcon}</span>
+                            <strong>#${displayNumber}</strong>
+                            <span class="sentence-display">
+                                ${ex.before} <span class="user-answer">${r.studentAnswer}</span> ${ex.after}
+                                <em style="color:#9ca3af;">(${ex.base})</em>
+                                <br>→ Correct answer: <span class="correction">${r.correctAnswer}</span>
+                            </span>
+                        `;
+                    }
+                    resultList.appendChild(item);
+                });
+
+                // Show results section
+                resultsSection.classList.add('visible');
+                resultsSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+
+            // ============ HIDE RESULTS ============
+            function hideResults() {
+                resultsSection.classList.remove('visible');
+                resultList.innerHTML = '';
+                scoreDisplay.innerHTML = '';
+                resultSummary.innerHTML = '';
+                resultSummary.className = 'result-summary';
+            }
+
+            // ============ RESET ALL INPUTS (without re-shuffling) ============
+            function resetAll() {
+                const inputs = getInputs();
+                inputs.forEach(input => {
+                    input.value = '';
+                    input.style.borderColor = '#d1d5db';
+                    input.style.backgroundColor = '#fff';
+                });
+                hideResults();
+                document.getElementById('exercises').scrollIntoView({ behavior: 'smooth', block: 'start' });
+                const firstInput = document.querySelector('.blank-input');
+                if (firstInput) firstInput.focus();
+            }
+
+            // ============ HIGHLIGHT INPUTS ON CHECK ============
+            function highlightInputs(data) {
+                const inputs = getInputs();
+                data.results.forEach((r, index) => {
+                    const input = inputs[index];
+                    if (r.isCorrect) {
+                        input.style.borderColor = '#10b981';
+                        input.style.backgroundColor = '#ecfdf5';
+                    } else {
+                        input.style.borderColor = '#ef4444';
+                        input.style.backgroundColor = '#fef2f2';
+                    }
+                });
+            }
+
+            function clearHighlights() {
+                const inputs = getInputs();
+                inputs.forEach(input => {
+                    input.style.borderColor = '#d1d5db';
+                    input.style.backgroundColor = '#fff';
+                });
+            }
+
+            // ============ EVENT LISTENERS ============
+            btnCheck.addEventListener('click', () => {
+                clearHighlights();
+                const data = checkAnswers();
+                highlightInputs(data);
+                displayResults(data);
+            });
+
+            btnReset.addEventListener('click', () => {
+                clearHighlights();
+                resetAll();
+            });
+
+            btnTryAgain.addEventListener('click', () => {
+                clearHighlights();
+                resetAll();
+            });
+
+            btnShuffle.addEventListener('click', () => {
+                shuffleAndRender();
+            });
+
+            // ============ KEYBOARD SHORTCUTS ============
+            document.addEventListener('keydown', (e) => {
+                // Ctrl+Enter or Cmd+Enter to check answers
+                if ((e.ctrlKey || e.metaKey) && e.key === 'Enter') {
+                    e.preventDefault();
+                    clearHighlights();
+                    const data = checkAnswers();
+                    highlightInputs(data);
+                    displayResults(data);
+                }
+                // Escape to reset (when results are visible)
+                if (e.key === 'Escape' && resultsSection.classList.contains('visible')) {
+                    clearHighlights();
+                    resetAll();
+                }
+            });
+
+            // ============ INITIALIZE ============
+            function init() {
+                // Shuffle the exercises on first load
+                shuffleArray(exercises);
+                renderExercises();
+                hideResults();
+                setTimeout(() => {
+                    const firstInput = document.querySelector('.blank-input');
+                    if (firstInput) firstInput.focus();
+                }, 300);
+            }
+
+            init();
+            console.log('📝 ESL -ed vs -ing Adjectives Practice Ready!');
+            console.log('🔀 Sentences are randomly shuffled for extra difficulty.');
+            console.log('💡 Tip: Press Ctrl+Enter (or Cmd+Enter) to check answers quickly.');
+            console.log('💡 Press Escape to reset after seeing results.');
+        })();
+    </script>
+</body>
+</html>
